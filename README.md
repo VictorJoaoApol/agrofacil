@@ -100,3 +100,41 @@ O **AgroFácil** surge para resolver esses problemas em uma única plataforma, u
 │   Sensores (ESP32/Arduino) ou simulador │
 └─────────────────────────────────────────┘
 ```
+
+
+# Como rodar na sua máquina 🧐🤔🤨
+
+### 1 - Setup do ambiente
+
+As versões escritas foram as que nós usamos no projeto
+Precisa ter no seu ambiente de desenvolvimento (Windows):
+- Composer (v2.9+)
+- Node.js (v22.17.0)
+- XAMPP (v3.3.0)
+- Serviço de email (Usamos um que chama "Mailtrap" pela web)
+- Navegador
+
+### 2 - Baixar repositório
+
+Baixe o repositório e coloque a pasta `agrofacil` dentro de `C:/xampp/htdocs/` ou aonde quer que esteja sua pasta htdocs do XAMPP
+
+### 3 - Instalar dependências
+
+Abra o CMD na pasta `agrofacil/src/api/` e rode `composer install`
+Abra o CMD na pasta `agrofacil/src/frontend/` e rode `npm install`
+
+### 4 - Credenciais
+
+Abra o arquivo `.env.example` e preencha suas credenciais. Depois, renomeie o arquivo para `.env`
+
+### 5 - Iniciar ambiente
+
+"Já vão abrindo o XAMPP, startando o apache, abrindo o MySQL..." - GUEDES, Cristiano
+Ligue o Apache e o MySQL do XAMPP
+Abra o phpMyAdmin, na aba de SQL.
+Copie o conteúdo do arquivo `agrofacil/src/api/src/db/sql/agrofacil_db.sql` e cole no phpMyAdmin, e rode a query.
+Abra o CMD na pasta `agrofacil/src/frontend` e rode `npm run dev`
+
+Acesse `localhost:5173`
+
+## Pronto!
